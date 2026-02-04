@@ -1,0 +1,207 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+  }
+  
+  body {
+    min-height: 100vh;
+    background: linear-gradient(to right, #e2e2e2, #c9d6ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+  }
+  
+  /* ================= CONTAINER ================= */
+  
+  .cont {
+    background: #fff;
+    width: 100%;
+    max-width: 450px;
+    padding: 1.8rem;
+    border-radius: 12px;
+    box-shadow: 0 20px 35px rgba(0, 0, 0, 0.25);
+  }
+  
+  /* ================= FORM ================= */
+  
+  form {
+    margin: 0 1rem;
+  }
+  
+  .form-title {
+    font-size: 1.6rem;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 1rem;
+  }
+  
+  /* ================= INPUT ================= */
+  
+  .input-group {
+    position: relative;
+    margin-bottom: 20px;
+  }
+  
+  .input-group i {
+    position: absolute;
+    top: 50%;
+    left: 5px;
+    transform: translateY(-50%);
+    color: #333;
+  }
+  
+  input {
+    width: 100%;
+    padding: 10px 10px 10px 30px;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #757575;
+    font-size: 15px;
+  }
+  
+  input:focus {
+    outline: none;
+    border-bottom: 2px solid hsl(327, 90%, 28%);
+  }
+  
+  input::placeholder {
+    color: transparent;
+  }
+  
+  label {
+    position: absolute;
+    left: 30px;
+    top: 10px;
+    color: #757575;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+  
+  input:focus ~ label,
+  input:not(:placeholder-shown) ~ label {
+    top: -12px;
+    font-size: 12px;
+    color: hsl(327, 90%, 28%);
+  }
+  
+  /* ================= RECOVER ================= */
+  
+  .recover {
+    text-align: right;
+    margin-bottom: 1rem;
+  }
+  
+  .recover a {
+    color: rgb(125, 125, 235);
+    text-decoration: none;
+    font-size: 0.9rem;
+  }
+  
+  .recover a:hover {
+    text-decoration: underline;
+  }
+  
+  /* ================= BUTTON ================= */
+  
+  .btn {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    background: rgb(125, 125, 235);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .btn:hover {
+    background: #07001f;
+  }
+  
+  /* ================= OR & ICONS ================= */
+  
+  .or {
+    text-align: center;
+    margin: 15px 0;
+    font-size: 0.9rem;
+  }
+  
+  .icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 10px;
+  }
+  
+  .icons i {
+    font-size: 1.4rem;
+    color: rgb(125, 125, 235);
+    border: 2px solid #dfe9f5;
+    padding: 10px 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  .icons i:hover {
+    background: #07001f;
+    color: #fff;
+  }
+  
+  /* ================= LINKS ================= */
+  
+  .links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+    font-size: 0.9rem;
+  }
+  
+  button {
+    background: transparent;
+    border: none;
+    color: rgb(125, 125, 235);
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    text-decoration: underline;
+  }
+  
+  /* ================= RESPONSIVE ================= */
+  
+  /* Tablets */
+  @media (max-width: 768px) {
+    .cont {
+      padding: 1.5rem;
+    }
+  }
+  
+  /* Mobile */
+  @media (max-width: 480px) {
+    body {
+      padding: 0;
+    }
+  
+    .cont {
+      min-height: 100vh;
+      max-width: 100%;
+      border-radius: 0;
+      padding: 1.2rem;
+    }
+  
+    .form-title {
+      font-size: 1.4rem;
+    }
+  
+    .icons i {
+      font-size: 1.2rem;
+      padding: 8px 12px;
+    }
+  }
+  
